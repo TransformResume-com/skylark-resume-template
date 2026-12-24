@@ -10,6 +10,14 @@
 
 A friendly, one-page A4 resume for customer success and customer support leads. A profile with a three-fact service levels strip (satisfaction, first reply time, retention) leads the page, followed by roles with team size, escalation highlights, education, certifications and a tooling grid. Rounded sans type in navy-grey with sky blue accents, single column, no photo.
 
+## Who this is for
+
+A friendly, one-page A4 resume for customer success and customer support leads.
+
+## Keywords
+
+Skylark resume template, Skylark resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
